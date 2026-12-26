@@ -13,7 +13,7 @@ Currently improving my programming skills and building real-world projects.
 ## 🛠 Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,cpp,cs,html,css,js,php,mysql,sqlserver,wordpress,ai" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,cs,html,css,js,php,mysql,sqlite,wordpress,ai" />
 </p>
 
 ---
