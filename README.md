@@ -30,7 +30,8 @@ Currently improving my programming skills and building real-world projects.
 
 ## 🚀 Projects
 
-- **Statistics – Descriptive Statistics Toolkit:** A Python desktop application for statistical analysis, data visualization, and generating PDF reports.
+- **[Statistics – Descriptive Statistics Toolkit](https://github.com/Mahsakargar/Statistics-And-Probability):** A Python desktop application for descriptive statistical analysis, data visualization, and PDF report generation.
+
 - **Web Development Projects:** Building responsive websites using HTML, CSS, JavaScript, and PHP.
 
 ---
