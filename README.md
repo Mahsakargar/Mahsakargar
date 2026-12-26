@@ -13,7 +13,7 @@ Currently improving my programming skills and building real-world projects.
 ## 🛠 Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,cpp,cs,html,css,js,php,mysql,sqlite,git,github,vscode,visualstudio,wordpress,ai" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,cs,html,css,js,php,mysql,sqlserver,wordpress,ai" />
 </p>
 
 ---
@@ -30,8 +30,7 @@ Currently improving my programming skills and building real-world projects.
 
 ## 🚀 Projects
 
-- **[Statistics – Descriptive Statistics Toolkit](https://github.com/Mahsakargar/Statistics-And-Probability):** A Python desktop application for descriptive statistical analysis, data visualization, and PDF report generation.
-
+- **Statistics – Descriptive Statistics Toolkit:** A Python desktop application for statistical analysis, data visualization, and generating PDF reports.
 - **Web Development Projects:** Building responsive websites using HTML, CSS, JavaScript, and PHP.
 
 ---
@@ -41,7 +40,6 @@ Currently improving my programming skills and building real-world projects.
 - Backend Development
 - Database Systems
 - Software Development
-- Cybersecurity
 - Problem Solving
 
 ---
